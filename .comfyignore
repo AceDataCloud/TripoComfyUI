@@ -1,0 +1,7 @@
+.github/
+tests/
+__pycache__/
+*.pyc
+.env*
+*.zip
+package-manifest.json
