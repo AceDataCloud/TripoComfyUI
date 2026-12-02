@@ -1,0 +1,18 @@
+[project]
+name = "ace-tripo"
+version = "0.1.0"
+description = "Generate Tripo 3D assets and recover original Ace Data Cloud tasks in ComfyUI"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = ["requests>=2.31,<3"]
+classifiers = ["Operating System :: OS Independent"]
+
+[project.urls]
+Repository = "https://github.com/AceDataCloud/TripoComfyUI"
+Documentation = "https://github.com/AceDataCloud/TripoComfyUI#readme"
+"Bug Tracker" = "https://github.com/AceDataCloud/TripoComfyUI/issues"
+
+[tool.comfy]
+PublisherId = "acedatacloud"
+DisplayName = "Ace Tripo 3D"
+Icon = "https://raw.githubusercontent.com/AceDataCloud/TripoComfyUI/main/assets/logo-400.png"
